@@ -172,6 +172,70 @@ Overzicht van de openstaande vacatures bij Sopra Steria Nederland (Nieuwegein) e
 
 ---
 
+## 9. Data Scientist LLM
+
+**Locatie:** Nieuwegein (hybride)
+**Contract:** Vast, 32-40 uur per week
+**Salaris:** EUR 4.000 - EUR 6.000 bruto/maand (o.b.v. 40 uur)
+
+### Beschrijving
+Sopra Steria zoekt een innovatieve en ervaren Data Scientist gespecialiseerd in Large Language Models (LLMs). In deze rol sta je aan de voorhoede van het ontwikkelen en implementeren van geavanceerde NLP-oplossingen, waarbij je de brug slaat tussen opkomende technologieen en concrete businessbehoeften. Je biedt begeleiding en mentorship aan collega's en klanten op jouw expertisegebied.
+
+### Vereisten
+- Masterdiploma (of gelijkwaardig door ervaring) in een sterk data-gedreven veld (informatica, statistiek, AI, etc.)
+- Minimaal 3-4 jaar werkervaring met machine learning (medior); 5+ jaar (senior)
+- Aantoonbare ervaring met data-preprocessing en feature-engineering voor NLP-taken
+- Kennis van modeloptimalisatie-technieken en deploymentstrategieen voor LLMs
+- Ervaring met NLP frameworks en tools (Hugging Face Transformers, fine-tuning, RAG)
+- Uitstekende probleemoplossende vaardigheden en constructieve aanpak
+- Sterke communicatieve vaardigheden: complexe concepten uitleggen aan technische en niet-technische doelgroepen
+- Technische skills: TensorFlow, CI/CD, Kubernetes, Git, Python
+- Nederlands (vereist) en Engels (professioneel niveau, mondeling en schriftelijk)
+- Passie voor continue verbetering, kennisdeling en het vooroplopen in het NLP-landschap
+
+### Team
+- Onderdeel van het Data Science & AI practice team binnen de Data area
+- Thema's: NLP, Computer Vision, MLOps, AIOps, Explainable AI (XAI)
+- Hightech omgeving met focus op kennis en innovatie
+- Open no-nonsense bedrijfscultuur met ruimte voor eigen initiatief
+
+**Bron:** [Data Scientist LLM - Sopra Steria](https://careers.soprasteria.com/job/data-scientist-llm-in-nieuwegein-netherlands-jid-5075)
+
+---
+
+## 10. Data Scientist / Machine Learning Engineer
+
+**Locatie:** Nieuwegein (hybride)
+**Contract:** Vast, 32-40 uur per week
+**Salaris:** EUR 4.000 - EUR 6.000 bruto/maand (o.b.v. 40 uur)
+
+### Beschrijving
+Sopra Steria zoekt een hands-on, resultaatgerichte Medior/Senior Data Scientist voor hun Data & AI practice. De rol omvat het vertalen van complexe businessvragen naar robuuste, end-to-end data science oplossingen: het ontwerpen, bouwen en operationaliseren van modellen die meetbare waarde leveren over diverse sectoren, zowel voor klantprojecten als interne productontwikkeling.
+
+### Vereisten
+- Masterdiploma (of gelijkwaardig door ervaring) in Computer Science, Statistiek, Toegepaste Wiskunde, Artificial Intelligence of verwant vakgebied
+- Minimaal 3+ jaar relevante praktische ervaring (medior); 5+ jaar (senior)
+- Gevorderde beheersing van Python
+- Ervaring met supervised en unsupervised learning algoritmen
+- Ervaring met het deployen van data science oplossingen/software in productie (Azure, AWS, GCP, Kubernetes, Docker, etc.)
+- Ervaring met bouwen en implementeren van advanced analytics oplossingen met referentiecases
+- Diepgaande kennis van open-source software en libraries in Python en/of R voor machine learning en deep learning
+- Ervaring met containerisatie en orchestratie (Docker en Kubernetes)
+- Kennis van infrastructure-as-code (Terraform/Bicep) op Azure of on-prem
+- Sterke kennis van MLOps toolchains: MLflow, Airflow, Azure ML SDK
+- Operationaliseren van modellen met MLOps/DevOps best practices, inclusief MLflow voor experiment tracking, CI/CD (Azure DevOps/GitHub Actions) voor geautomatiseerd testen en releasen
+- Adviesvaardig richting klanten over algoritme-selectie, schaalbare feature-engineering pipelines en cloud-native deployment patterns
+- Ervaring met platforms zoals Azure Machine Learning Services en Amazon SageMaker is een pre
+- Nederlands (vereist) en Engels
+
+### Team
+- Onderdeel van het Data Science & AI practice team binnen de Data area met 170+ professionals
+- Thema's: NLP, Computer Vision, MLOps, AIOps, Explainable AI (XAI)
+
+**Bron:** [Data Scientist / Machine Learning Engineer - Sopra Steria](https://careers.soprasteria.com/job/data-scientist-in-nieuwegein-netherlands-jid-1820)
+
+---
+
 ## Algemene Arbeidsvoorwaarden (alle vacatures)
 
 - Vast contract
